@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Modes</string>
+    <string name="a11y_desc">Blocks distracting apps at home before 20:30 and at night, reminds you to wind down, and starts your morning meditation.</string>
+</resources>
